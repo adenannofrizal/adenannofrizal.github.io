@@ -1,10 +1,2 @@
-github_users:
-  - canng
-
-repo_description_lines_max: 2
-
-github_repos:
-  - canng/geonate
-  - canng/RSASE_cnnTropiTrees
-  - canng/MBI-Modified_Baresoil_Index
-  - canng/AgriBIIFP
+github_users: []
+github_repos: []

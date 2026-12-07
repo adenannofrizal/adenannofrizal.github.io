@@ -1,22 +1,18 @@
 ---
 layout: page
+title: publications
 permalink: /publications/
-title: Publications
-description:
 nav: true
-nav_order: 3
+nav_order: 2
 ---
 
-<!-- _pages/publications.md -->
-
-<!-- Bibsearch Feature -->
-
-<p style="font-size: 16px">For a complete and updated list of publications, please visit my <a href="https://scholar.google.com/citations?hl=vi&authuser=3&user=xnzuZiAAAAAJ">Google Scholar</a> or <a href="https://www.researchgate.net/profile/Trong-Can-Nguyen">ResearchGate</a> </p>
-
-{% include bib_search.liquid %}
-
 <div class="publications">
-
 {% bibliography %}
-
 </div>
+
+## Manuscripts under review
+
+- Multi-scale retrieval of Norway spruce plant functional traits using DART-based hybrid inversion of airborne CASI and satellite EnMAP hyperspectral data (Science of Remote Sensing, 2026).
+- Multiscale estimation of chlorophyll and carotenoid content in Norway spruce: A Hybrid PROSAIL-Random forest approaches using UAV- and Aircraft-based hyperspectral data (Journal of Forest Science, 2026).
+
+Status as reported in the supplied CV.

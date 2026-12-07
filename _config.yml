@@ -4,15 +4,19 @@
 
 title: blank # the website title (if blank, full name will be used instead)
 first_name: Adenan
-middle_name:
+middle_name: Yandra
 last_name: Nofrizal
 contact_note: >
+  Feel free to contact me for research collaborations and academic inquiries.
 
-description: > # the ">" symbol means to ignore newlines until "footer_text:"
+description: >
+  Personal academic website of Adenan Yandra Nofrizal, PhD.
+  Research in hyperspectral remote sensing, vegetation spectroscopy,
+  radiative transfer modelling, geoinformatics, and artificial intelligence.
 
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
-keywords: jekyll, jekyll-theme, academic-website, portfolio-website # add your own keywords or leave empty
+keywords: remote sensing, hyperspectral remote sensing, GIS, vegetation spectroscopy, radiative transfer modelling, machine learning, Earth observation
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: icon.png # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
@@ -84,8 +88,8 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # Blog
 # -----------------------------------------------------------------------------
 
-blog_name: # blog_name will be displayed in your blog page
-blog_description: #
+blog_name: Research Notes
+blog_description: Research updates and insights into remote sensing and geoinformatics.
 permalink: /blog/:year/:title/
 lsi: false # produce an index for related posts
 
@@ -261,8 +265,8 @@ display_tags: ["publication", "project", "post", "special-issue"] # these tags w
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [Nguyen]
-  first_name: [C. T.]
+  last_name: [Nofrizal]
+  first_name: [Adenan Yandra, A. Y., A.Y., Adenan]
 
   style: apa
   locale: en
@@ -291,7 +295,7 @@ enable_publication_badges:
   altmetric: true # Altmetric badge (Customization options: https://badge-docs.altmetric.com/index.html)
   dimensions: true # Dimensions badge (Customization options: https://badge.dimensions.ai/)
   google_scholar: true # Google Scholar badge (https://scholar.google.com/intl/en/scholar/citations.html)
-  inspirehep: true # Inspire HEP badge (https://help.inspirehep.net/knowledge-base/citation-metrics/)
+  inspirehep: false # Inspire HEP badge (https://help.inspirehep.net/knowledge-base/citation-metrics/)
 
 # Filter out certain bibtex entry keywords used internally from the bib output
 filtered_bibtex_keywords:
