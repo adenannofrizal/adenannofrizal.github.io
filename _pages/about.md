@@ -1,62 +1,65 @@
 
 ---
 layout: about
-title: about
+title: 🏠
 permalink: /
-subtitle: >
-  Remote Sensing | Vegetation Spectroscopy | Geoinformatics
+subtitle: Researcher in Remote Sensing, Vegetation Spectroscopy & Geoinformatics
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: fig_pic.jpg
   image_circular: false
   more_info: >
-    <p>Remote Sensing Researcher</p>
-    <p>Charles University</p>
-    <p>Czech Republic</p>
+    <p>Remote Sensing & Geoinformatics</p>
+    <p>Charles University, Czech Republic</p>
+    <p>nofrizaa@natur.cuni.cz</p>
 
-selected_papers: true
-social: true
+selected_papers: true # includes a list of papers marked as "selected={true}"
+social: true # includes social icons at the bottom of the page
 
 announcements:
-  enabled: true
+  enabled: false # enable after updating personal news
   scrollable: true
-  limit: 5
+  limit: 10
 
 latest_posts:
-  enabled: false
+  enabled: false # enable after updating personal blog posts
   scrollable: true
-  limit: 3
+  limit: 5
 ---
 
-I am a **remote sensing and geoinformatics researcher** with a PhD from [Charles University](https://cuni.cz/UKEN-1.html), Czech Republic. My research focuses on hyperspectral remote sensing, vegetation dynamics, and biodiversity assessment through advanced Earth observation technologies.
+<br>
 
-My work integrates field spectroscopy, unmanned aerial vehicles (UAVs), airborne and satellite observations with **radiative transfer modelling, machine learning, and deep learning** to investigate vegetation responses to climate change and environmental stress.
+<b>Adenan Yandra Nofrizal</b> is a researcher specializing in <u>Remote Sensing</u>, <u>Vegetation Spectroscopy</u>, and <u>Geoinformatics</u>. He obtained his doctoral degree from <a href="https://cuni.cz/UKEN-1.html"><b>Charles University</b></a>, Czech Republic. His research focuses on understanding vegetation dynamics, plant functional traits, biodiversity, and ecosystem responses to climate change and environmental stress through advanced Earth observation technologies.
 
-I obtained my Master of Agriculture from [Shizuoka University](https://www.shizuoka.ac.jp/english/), Japan, and my BSc in Geography from the [State University of Padang](https://unp.ac.id/), Indonesia.
+<br>
+<br>
 
-From October 2024 to March 2025, I was a visiting researcher at the [University of Bonn](https://www.uni-bonn.de/en), Germany, focusing on three-dimensional DART radiative transfer modelling.
+His research integrates <u>Hyperspectral Remote Sensing</u>, <u>Radiative Transfer Modelling</u>, <u>Machine Learning</u>, and <u>Deep Learning</u> to investigate vegetation biophysical and biochemical properties across multiple spatial and temporal scales. He combines field spectroscopy, unmanned aerial vehicle (UAV), airborne, and satellite observations to develop quantitative approaches for vegetation characterization and environmental monitoring.
 
-## Research interests
+<br>
+<br>
 
-- **Imaging spectroscopy and hyperspectral remote sensing**
-- **Vegetation dynamics and plant functional traits**
-- **3D radiative transfer modelling**
-- **Machine learning and deep learning for Earth observation**
-- **Multiscale remote sensing and ecosystem monitoring**
-- **Biodiversity and environmental stress assessment**
+From October 2024 to March 2025, he was a visiting researcher at the <a href="https://www.uni-bonn.de/en"><b>University of Bonn</b></a>, Germany, focusing on three-dimensional radiative transfer modelling using the <i>Discrete Anisotropic Radiative Transfer</i> (DART) model for vegetation remote sensing.
 
-## Academic background
+<br>
+<br>
 
-| Period | Institution | Position / Degree |
-| :--- | :--- | :--- |
-| 2022–2026 | Charles University, Czech Republic | PhD |
-| 2024–2025 | University of Bonn, Germany | Visiting Researcher |
-| 2020–2022 | Shizuoka University, Japan | Master of Agriculture |
-| 2014–2018 | State University of Padang, Indonesia | BSc in Geography |
+He received his Master of Agriculture in 2022 from <a href="https://www.shizuoka.ac.jp/english/"><b>Shizuoka University</b></a>, Japan, and his Bachelor of Science in Geography in 2018 from the <a href="https://unp.ac.id/"><b>State University of Padang</b></a>, Indonesia. His interdisciplinary academic background connects geography, agricultural science, vegetation spectroscopy, and geospatial technologies to address environmental challenges.
 
-## Research collaboration
+<br>
+<br>
 
-I welcome opportunities for interdisciplinary research collaboration in remote sensing, vegetation spectroscopy, radiative transfer modelling, artificial intelligence, and environmental monitoring.
+His mission is to contribute to the advancement of <i>Environmental Remote Sensing</i> by integrating physical modelling, artificial intelligence, and multiscale Earth observation to improve our understanding of vegetation functioning, ecosystem dynamics, and environmental sustainability.
 
-For academic inquiries, please contact me at [nofrizaa@natur.cuni.cz](mailto:nofrizaa@natur.cuni.cz).
+<br>
+<br>
+
+<b>Research interests:</b> Hyperspectral Remote Sensing, Imaging Spectroscopy, Vegetation Dynamics, Plant Functional Traits, Radiative Transfer Modelling, Machine Learning, Deep Learning, Biodiversity Assessment, and Ecosystem Monitoring.
+
+<br>
+<br>
+
+<b>Contact:</b> <a href="mailto:nofrizaa@natur.cuni.cz">nofrizaa@natur.cuni.cz</a>.
+
+<br>
