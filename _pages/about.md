@@ -6,7 +6,7 @@ subtitle: Researcher in Remote Sensing, Vegetation Spectroscopy & Geoinformatics
 
 profile:
   align: right
-  image: fig_pic.jpg
+  image: prof_pic.jpg
   image_circular: false
   more_info: >
     <p>Remote Sensing & Geoinformatics</p>
