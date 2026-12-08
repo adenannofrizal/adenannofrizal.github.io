@@ -79,7 +79,14 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/repositories/";
               },
-            },{id: "post-biodiversity-intactness-footprint-data-on-scientific-data",
+            },{id: "nav-gallery",
+          title: "📷 Gallery",
+          description: "A visual journey through my research and academic experiences.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/gallery/";
+          },
+        },{id: "post-biodiversity-intactness-footprint-data-on-scientific-data",
         
           title: "📰 Biodiversity intactness footprint data on Scientific Data",
         
