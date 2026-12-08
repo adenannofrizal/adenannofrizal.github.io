@@ -65,8 +65,8 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/services/";
           },
-        },{id: "nav-contact",
-          title: "contact",
+        },{id: "nav-️-contact",
+          title: "✉️ Contact",
           description: "",
           section: "Navigation",
           handler: () => {
