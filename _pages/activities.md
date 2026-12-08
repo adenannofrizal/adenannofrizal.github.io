@@ -1,9 +1,9 @@
 ---
 layout: page
-title: activities
+title: "🌍 activities and news"
 permalink: /activities/
 nav: true
-nav_order: 6
+nav_order: 2
 ---
 
 ## Conferences
