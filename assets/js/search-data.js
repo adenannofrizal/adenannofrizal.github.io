@@ -52,7 +52,7 @@ ninja.data = [{
             window.location.href = "/contact/";
           },
         },{id: "nav-gallery",
-          title: "📷 Gallery",
+          title: "Gallery",
           description: "A visual journey through my research and academic experiences.",
           section: "Navigation",
           handler: () => {
