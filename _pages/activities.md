@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Activities and News"
+title: "Activities & News"
 nav_icon: "🌍"
 permalink: /activities/
 nav: true
