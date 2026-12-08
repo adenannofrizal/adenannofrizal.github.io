@@ -1,3 +1,21 @@
+- date: "2026-10-09"
+  display_date: "09 October 2026"
+  type: Academic Achievement
+  description: >
+    I am delighted to announce that I have successfully
+    defended my doctoral dissertation at
+    <b>Charles University</b>, Czech Republic.
+
+- date: "2026-09-30"
+  display_date: "30 Sepember 2026"
+  type: Publication
+  icon: fa-solid fa-book-open
+  description: >
+    I am happy to announce that our latest article entitled
+    <b>“Cross-scale as-sessment of pigment differences between healthy and bark-beetle-damaged Norway spruce stands using UAV and airborne hyperspectral imagery”</b>
+    has been published in <i>Journal of Forest Science</i>
+    (Scopus Q2, IF: 1.2).
+    
 - date: "2026-06-04"
   display_date: "2–4 June 2026"
   type: Conference
