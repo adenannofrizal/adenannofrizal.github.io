@@ -272,11 +272,11 @@ ninja.data = [{
           window.open("https://scholar.google.com/citations?user=FqkFQaAAAAAJ", "_blank");
         },
       },{
-        id: 'social-researchgate_id',
-        title: 'Researchgate_id',
+        id: 'social-researchgate',
+        title: 'ResearchGate',
         section: 'Socials',
         handler: () => {
-          window.open("", "_blank");
+          window.open("https://www.researchgate.net/profile/Adenan-Yandra-Nofrizal/", "_blank");
         },
       },{
         id: 'social-linkedin',
