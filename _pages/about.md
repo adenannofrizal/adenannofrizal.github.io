@@ -19,7 +19,7 @@ social: true
 announcements:
   enabled: false
   scrollable: true
-  limit: 10
+  limit: 5
 
 latest_posts:
   enabled: false
@@ -53,7 +53,6 @@ His mission is to contribute to the advancement of <i>Environmental Remote Sensi
 <!-- ======================================= -->
 <!-- LATEST ACTIVITIES & NEWS                 -->
 <!-- ======================================= -->
-
 <hr style="margin-top: 30px; margin-bottom: 25px;">
 
 <h2>
