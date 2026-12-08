@@ -632,14 +632,9 @@ jekyll_get_json:
 
 jsonresume:
   - basics
-  - work
+  - interests
   - education
-  - publications
-  - projects
-  - volunteer
-  - awards
+  - work
   - certificates
   - skills
   - languages
-  - interests
-  - references
