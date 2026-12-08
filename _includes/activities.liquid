@@ -1,0 +1,57 @@
+{% assign activities = site.data.activities | sort: "date" | reverse %}
+{% assign activity_limit = include.limit | default: activities.size %}
+
+<div class="news">
+  <div class="table-responsive">
+
+    <table class="table table-sm table-borderless">
+
+      <tbody>
+
+        {% for activity in activities limit:activity_limit %}
+
+          <tr>
+
+            <th scope="row"
+                style="width: 155px;
+                       min-width: 125px;
+                       vertical-align: top;
+                       font-size: 0.85rem;
+                       padding-top: 12px;">
+
+              <span style="color: var(--global-theme-color);">
+                {{ activity.display_date }}
+              </span>
+
+            </th>
+
+            <td style="padding-top: 12px;
+                       padding-bottom: 12px;
+                       line-height: 1.6;">
+
+              <i class="{{ activity.icon }}"
+                 style="color: var(--global-theme-color);
+                        margin-right: 5px;">
+              </i>
+
+              {{ activity.description }}
+
+              {% if activity.type == "Publication" %}
+                <a href="{{ '/publications/' | relative_url }}"
+                   style="white-space: nowrap;">
+                  [Publications]
+                </a>
+              {% endif %}
+
+            </td>
+
+          </tr>
+
+        {% endfor %}
+
+      </tbody>
+
+    </table>
+
+  </div>
+</div>
