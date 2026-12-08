@@ -1,3 +1,4 @@
+
 <ul class="list-group list-group-flush">
   {% for content in data[1] %}
     <li class="list-group-item">
@@ -5,14 +6,14 @@
 
         <div class="education-date-column">
 
-          {% assign startDate = content.startDate | replace: '-', '.' %}
-          {% assign endDate = content.endDate | replace: '-', '.' %}
+          {% assign startDate = content.startDate | slice: 0, 7 | replace: '-', '.' %}
+          {% assign endDate = content.endDate | slice: 0, 7 | replace: '-', '.' %}
 
           <span class="badge font-weight-bold education-date-badge">
             {{ startDate }}–{{ endDate }}
           </span>
 
-          {% if content.location %}
+          {% if content.location != blank %}
             <div class="education-location">
               <i class="fa-solid fa-location-dot"></i>
               {{ content.location }}
@@ -24,7 +25,7 @@
         <div class="education-details">
 
           <h6 class="title font-weight-bold">
-            {% if content.url %}
+            {% if content.url != blank %}
               <a href="{{ content.url }}">
                 {{ content.studyType }}
               </a>
@@ -37,7 +38,7 @@
             {{ content.institution }}
           </h6>
 
-          {% if content.area %}
+          {% if content.area != blank %}
             <h6 class="area">
               <i>{{ content.area }}</i>
             </h6>
