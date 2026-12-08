@@ -4,25 +4,28 @@
       <div class="row flex-nowrap">
 
         <!-- Date and location -->
-        <div class="col-auto text-center"
-             style="width: 155px; flex: 0 0 155px;">
+        <div class="col-auto"
+             style="width: 140px;
+                    flex: 0 0 140px;
+                    padding-left: 5px;
+                    padding-right: 10px;
+                    text-align: left;">
 
           {% assign startDate = content.startDate | slice: 0, 7 | replace: '-', '.' %}
           {% assign endDate = content.endDate | slice: 0, 7 | replace: '-', '.' %}
 
           <span class="badge font-weight-bold"
-                style="width: 120px;
-                       font-size: 12px;
-                       padding: 4px 3px;
+                style="font-size: 12px;
+                       padding: 3px 5px;
                        white-space: nowrap;
-                       text-align: center;">
-            {{ startDate }}–{{ endDate }}
+                       width: auto;">
+            {{ startDate }} - {{ endDate }}
           </span>
 
           {% if content.location != blank %}
             <div style="font-size: 12px;
                         margin-top: 5px;
-                        text-align: center;">
+                        text-align: left;">
               <i class="fa-solid fa-location-dot"
                  style="color: var(--global-theme-color);">
               </i>
