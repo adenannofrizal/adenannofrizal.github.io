@@ -69,24 +69,25 @@
       "icon": "fa-solid fa-seedling"
     }
   ],
+ 
   "education": [
     {
       "institution": "Charles University",
       "location": "Prague, Czech Republic",
       "url": "https://cuni.cz/UKEN-1.html",
       "area": "Applied Geoinformatics and Cartography",
-      "studyType": "Ph.D.",
-      "startDate": "2022",
-      "endDate": "2026"
+      "studyType": "Doctor of Philosophy (Ph.D)",
+      "startDate": "2022-10",
+      "endDate": "2026-09"
     },
     {
       "institution": "Shizuoka University",
       "location": "Shizuoka, Japan",
       "url": "https://www.shizuoka.ac.jp/english/",
-      "area": "Agriculture",
+      "area": "Bioresource Sciences",
       "studyType": "Master of Agriculture (M.Agr.)",
-      "startDate": "2020",
-      "endDate": "2022"
+      "startDate": "2020-10",
+      "endDate": "2022-09"
     },
     {
       "institution": "State University of Padang",
@@ -94,8 +95,8 @@
       "url": "https://unp.ac.id/",
       "area": "Geography",
       "studyType": "Bachelor of Science (B.Sc.)",
-      "startDate": "2014",
-      "endDate": "2018"
+      "startDate": "2014-08",
+      "endDate": "2018-08"
     }
   ],
   "work": [
