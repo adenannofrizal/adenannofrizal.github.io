@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-activities-amp-news",
           title: "Activities &amp; News",
-          description: "",
+          description: "Latest research activities, publications, conferences and academic achievements.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/activities/";
