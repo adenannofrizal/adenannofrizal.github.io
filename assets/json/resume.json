@@ -104,8 +104,8 @@
       "name": "Department of Applied Geoinformatics and Cartography, Charles University, Czech Republic",
       "position": "PhD Researcher",
       "url": "https://cuni.cz/UKEN-1.html",
-      "startDate": "2022",
-      "endDate": "2026"
+      "startDate": "2022-10",
+      "endDate": "2026-09"
     },
     {
       "name": "Remote Sensing Research Group, Department of Geography, University of Bonn, Germany",
@@ -154,21 +154,21 @@
     {
       "name": "Introduction to Hyperspectral Remote Sensing",
       "date": "",
-      "issuer": "ESA EO College — Course",
+      "issuer": "ESA EO College — Online Course",
       "url": "https://eo-college.org/",
       "icon": "fa-solid fa-satellite"
     },
     {
       "name": "Imaging Spectroscopy for Agriculture Applications",
       "date": "",
-      "issuer": "ESA EO College — Course",
+      "issuer": "ESA EO College — Online Course",
       "url": "https://eo-college.org/",
       "icon": "fa-solid fa-seedling"
     },
     {
       "name": "Imaging Spectroscopy for Forest Applications",
       "date": "",
-      "issuer": "ESA EO College — Course",
+      "issuer": "ESA EO College — Online Course",
       "url": "https://eo-college.org/",
       "icon": "fa-solid fa-tree"
     }
@@ -229,6 +229,7 @@
         "Agisoft Metashape",
         "Hemisfer",
         "Terrestrial Laser Scanning (TLS)"
+        "Blender"
       ]
     }
   ],
