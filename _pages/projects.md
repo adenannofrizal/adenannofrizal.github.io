@@ -1,6 +1,7 @@
 ---
 layout: page
-title: "🛰️ Research & Projects"
+title: "Research & Projects"
+nav_icon: "🛰️"
 permalink: /projects/
 nav: true
 nav_order: 3
