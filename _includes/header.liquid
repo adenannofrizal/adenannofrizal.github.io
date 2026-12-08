@@ -1,6 +1,6 @@
 <header>
   <!-- Nav Bar -->
-  <nav id="navbar" class="navbar navbar-light navbar-expand-sm {% if site.navbar_fixed %}fixed-top{% else %}sticky-top{% endif %}" role="navigation">
+  <nav id="navbar" class="navbar navbar-light navbar-expand-xl {% if site.navbar_fixed %}fixed-top{% else %}sticky-top{% endif %}" role="navigation">
     <div class="container">
       {% if page.permalink != '/' %}
         <a class="navbar-brand title font-weight-lighter" href="{{ site.baseurl }}/">
@@ -21,9 +21,11 @@
           {% endif %}
         </a>
       {% elsif site.enable_navbar_social %}
-        <!-- Social Icons -->
-        <div class="navbar-brand social">{% include social.liquid %}</div>
+        <div class="navbar-brand social">
+          {% include social.liquid %}
+        </div>
       {% endif %}
+
       <!-- Navbar Toggle -->
       <button
         class="navbar-toggler collapsed ml-auto"
@@ -40,16 +42,14 @@
         <span class="icon-bar bottom-bar"></span>
       </button>
 
-      <div class="collapse navbar-collapse text-right" id="navbarNav">
-        <ul class="navbar-nav ml-auto flex-nowrap">
-          {% for page in site.pages %}
-            {% if page.permalink == '/' %} {% assign about_title = page.title %} {% endif %}
-          {% endfor %}
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ml-auto">
 
-          <!-- About -->
+          <!-- Home -->
           <li class="nav-item {% if page.permalink == '/' %}active{% endif %}">
-            <a class="nav-link" href="{{ '/' | relative_url }}">
-              {{- about_title }}
+            <a class="nav-link nav-stacked" href="{{ '/' | relative_url }}">
+              <span class="nav-icon" aria-hidden="true">🏠</span>
+              <span class="nav-text">Home</span>
               {% if page.permalink == '/' %}
                 <span class="sr-only">(current)</span>
               {% endif %}
@@ -59,17 +59,19 @@
           <!-- Other pages -->
           {% assign sorted_pages = site.pages | sort: 'nav_order' %}
           {% for p in sorted_pages %}
-            {% if p.nav and p.autogen == null %}
+            {% if p.nav and p.autogen == null and p.permalink != '/' %}
+
               {% if p.dropdown %}
                 {% assign has_active_child = false %}
                 {% for child in p.children %}
-                  {% if page.title == child.title %}
+                  {% if page.title == child.title or page.url == child.permalink %}
                     {% assign has_active_child = true %}
                   {% endif %}
                 {% endfor %}
+
                 <li class="nav-item dropdown {% if page.title == p.title or has_active_child %}active{% endif %}">
                   <a
-                    class="nav-link dropdown-toggle"
+                    class="nav-link nav-stacked dropdown-toggle"
                     href="#"
                     id="navbarDropdown"
                     role="button"
@@ -77,18 +79,25 @@
                     aria-haspopup="true"
                     aria-expanded="false"
                   >
-                    {{- p.title }}
+                    <span class="nav-icon" aria-hidden="true">
+                      {{ p.nav_icon | default: '☰' }}
+                    </span>
+                    <span class="nav-text nav-dropdown-text">
+                      {{ p.title }}
+                    </span>
+
                     {% if page.title == p.title or has_active_child %}
                       <span class="sr-only">(current)</span>
                     {% endif %}
                   </a>
+
                   <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdown">
                     {% for child in p.children %}
                       {% if child.title == 'divider' %}
                         <div class="dropdown-divider"></div>
                       {% else %}
                         <a
-                          class="dropdown-item {% if page.title == child.title %}active{% endif %}"
+                          class="dropdown-item {% if page.title == child.title or page.url == child.permalink %}active{% endif %}"
                           href="{% if child.permalink contains '://' %}{{ child.permalink }}{% else %}{{ child.permalink | relative_url }}{% endif %}"
                         >
                           {{- child.title -}}
@@ -97,18 +106,27 @@
                     {% endfor %}
                   </div>
                 </li>
+
               {% else %}
                 {% assign parent_link = p.permalink | remove: 'index.html' %}
                 <li class="nav-item {% if page.url contains parent_link %}active{% endif %}">
+
                   {%- if p.permalink contains '://' -%}
                     {%- assign url = p.permalink -%}
                   {%- elsif p.permalink contains '/blog/' -%}
                     {%- assign url = '/blog/' -%}
                   {%- else -%}
                     {%- assign url = p.url -%}
-                  {%- endif %}
-                  <a class="nav-link" href="{{ url | relative_url }}">
-                    {{- p.title }}
+                  {%- endif -%}
+
+                  <a class="nav-link nav-stacked" href="{{ url | relative_url }}">
+                    <span class="nav-icon" aria-hidden="true">
+                      {{ p.nav_icon | default: '📄' }}
+                    </span>
+                    <span class="nav-text">
+                      {{ p.title }}
+                    </span>
+
                     {% if page.url contains p.url %}
                       <span class="sr-only">(current)</span>
                     {% endif %}
@@ -117,30 +135,43 @@
               {% endif %}
             {% endif %}
           {% endfor %}
+
+          <!-- Search -->
           {% if site.search_enabled %}
-            <!-- Search -->
             <li class="nav-item">
-              <button id="search-toggle" title="Search" onclick="openSearchModal()">
-                <span class="nav-link">ctrl k <i class="ti ti-search"></i></span>
+              <button id="search-toggle" title="Search" aria-label="Search" onclick="openSearchModal()">
+                <span class="nav-link nav-stacked">
+                  <span class="nav-icon">
+                    <i class="ti ti-search"></i>
+                  </span>
+                  <span class="nav-text">Search</span>
+                </span>
               </button>
             </li>
           {% endif %}
+
+          <!-- Theme Toggle -->
           {% if site.enable_darkmode %}
-            <!-- Toogle theme mode -->
             <li class="toggle-container">
-              <button id="light-toggle" title="Change theme">
-                <i class="ti ti-sun-moon" id="light-toggle-system"></i>
-                <i class="ti ti-moon-filled" id="light-toggle-dark"></i>
-                <i class="ti ti-sun-filled" id="light-toggle-light"></i>
+              <button id="light-toggle" title="Change theme" aria-label="Change theme">
+                <span class="nav-stacked">
+                  <span class="nav-icon">
+                    <i class="ti ti-sun-moon" id="light-toggle-system"></i>
+                    <i class="ti ti-moon-filled" id="light-toggle-dark"></i>
+                    <i class="ti ti-sun-filled" id="light-toggle-light"></i>
+                  </span>
+                  <span class="nav-text">Theme</span>
+                </span>
               </button>
             </li>
           {% endif %}
+
         </ul>
       </div>
     </div>
   </nav>
+
   {% if site.enable_progressbar %}
-    <!-- Scrolling Progress Bar -->
     <progress id="progress" value="0">
       <div class="progress-container">
         <span class="progress-bar"></span>
