@@ -1,17 +1,12 @@
 ---
 layout: page
-title: Submenus
+title: "☰ Submenus"
 nav: true
-nav_order: 8
+nav_order: 9
 dropdown: true
 children:
-  - title: SDGs
+  - title: "🌍 SDGs"
     permalink: /sdgs/
-  - title: Gallery
-    permalink: /gallery/
-  - title: geonate
-    permalink: https://canng.github.io/geonate/
-  - title: Repositories
+  - title: "💻 Repositories"
     permalink: /repositories/
-  - title: divider
 ---
