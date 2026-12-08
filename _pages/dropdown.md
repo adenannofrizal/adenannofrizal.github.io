@@ -1,6 +1,7 @@
 ---
 layout: page
-title: "☰ Submenus"
+title: "Submenus"
+nav_icon: "☰"
 nav: true
 nav_order: 9
 dropdown: true
