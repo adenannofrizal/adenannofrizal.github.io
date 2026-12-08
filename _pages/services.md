@@ -1,7 +1,8 @@
 ---
 layout: page
 permalink: /services/
-title: "🤝 Services & Communities"
+title: "Services & Communities"
+nav_icon: "🤝"
 description:
 nav: true
 nav_order: 6
