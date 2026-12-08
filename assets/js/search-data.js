@@ -30,8 +30,8 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "nav-projects",
-          title: "projects",
+        },{id: "nav-️-research-amp-projects",
+          title: "🛰️ research &amp; projects",
           description: "",
           section: "Navigation",
           handler: () => {
