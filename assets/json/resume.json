@@ -41,7 +41,7 @@
   },
   "interests": [
     {
-      "name": "Hyperspectral Remote Sensing & Imaging Spectroscopy",
+      "name": "Hyperspectral Remote Sensing, LiDAR & Imaging Spectroscopy",
       "icon": "fa-solid fa-satellite"
     },
     {
@@ -65,7 +65,7 @@
       "icon": "fa-solid fa-tree"
     },
     {
-      "name": "Vegetation Responses to Climate Change & Environmental Stress",
+      "name": "Precision Agriculture",
       "icon": "fa-solid fa-seedling"
     }
   ],
