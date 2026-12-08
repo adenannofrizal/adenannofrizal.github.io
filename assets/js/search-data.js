@@ -16,8 +16,8 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/activities/";
           },
-        },{id: "nav-cv",
-          title: "📋 cv",
+        },{id: "nav-curriculum-vitae",
+          title: "📋 curriculum vitae",
           description: "",
           section: "Navigation",
           handler: () => {
