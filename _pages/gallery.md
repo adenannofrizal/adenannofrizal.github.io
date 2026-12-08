@@ -1,6 +1,7 @@
 ---
 layout: page
-title: "📷 Gallery"
+title: "Gallery"
+nav_icon: "📷"
 permalink: /gallery/
 description: A visual journey through my research and academic experiences.
 nav: true
