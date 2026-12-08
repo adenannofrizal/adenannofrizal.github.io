@@ -2,7 +2,7 @@
 layout: page
 title: news
 permalink: /news/
-nave : false
+nav : false
 ---
 
 {% include news.liquid %}
