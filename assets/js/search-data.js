@@ -17,21 +17,21 @@ ninja.data = [{
             window.location.href = "/activities/";
           },
         },{id: "nav-curriculum-vitae",
-          title: "📋 Curriculum vitae",
+          title: "Curriculum vitae",
           description: "",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "nav-️-research-amp-projects",
-          title: "🛰️ Research &amp; Projects",
+        },{id: "nav-research-amp-projects",
+          title: "Research &amp; Projects",
           description: "",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
           },
         },{id: "nav-publications",
-          title: "📝 Publications",
+          title: "Publications",
           description: "",
           section: "Navigation",
           handler: () => {
