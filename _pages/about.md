@@ -64,7 +64,7 @@ His mission is to contribute to the advancement of <i>Environmental Remote Sensi
 
 <div style="margin-top: 15px;">
 
-{% include activities.liquid limit=10 %}
+{% include activities.liquid limit=5 %}
 
 </div>
 
