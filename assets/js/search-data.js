@@ -10,7 +10,7 @@ ninja.data = [{
       window.location.href = "/";
     },
   },{id: "nav-activities-and-news",
-          title: "🌍 Activities and News",
+          title: "Activities and News",
           description: "",
           section: "Navigation",
           handler: () => {
