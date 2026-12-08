@@ -51,42 +51,28 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/contact/";
           },
-        },{id: "dropdown-sdgs",
-              title: "SDGs",
-              description: "",
-              section: "Dropdown",
-              handler: () => {
-                window.location.href = "/sdgs/";
-              },
-            },{id: "dropdown-gallery",
-              title: "Gallery",
-              description: "",
-              section: "Dropdown",
-              handler: () => {
-                window.location.href = "/gallery/";
-              },
-            },{id: "dropdown-geonate",
-              title: "geonate",
-              description: "",
-              section: "Dropdown",
-              handler: () => {
-                window.location.href = "https://canng.github.io/geonate/";
-              },
-            },{id: "dropdown-repositories",
-              title: "Repositories",
-              description: "",
-              section: "Dropdown",
-              handler: () => {
-                window.location.href = "/repositories/";
-              },
-            },{id: "nav-gallery",
+        },{id: "nav-gallery",
           title: "📷 Gallery",
           description: "A visual journey through my research and academic experiences.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/gallery/";
           },
-        },{id: "post-biodiversity-intactness-footprint-data-on-scientific-data",
+        },{id: "dropdown-sdgs",
+              title: "🌍 SDGs",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/sdgs/";
+              },
+            },{id: "dropdown-repositories",
+              title: "💻 Repositories",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/repositories/";
+              },
+            },{id: "post-biodiversity-intactness-footprint-data-on-scientific-data",
         
           title: "📰 Biodiversity intactness footprint data on Scientific Data",
         
