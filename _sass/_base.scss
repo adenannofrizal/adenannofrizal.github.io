@@ -1424,36 +1424,133 @@ figure.cover {
   }
 }
 
-/* Two-level navigation menu */
 
-.navbar .navbar-nav {
-  align-items: flex-start;
+// ==========================================
+// CUSTOM ACADEMIC NAVIGATION MENU
+// ==========================================
+
+#navbar > .container {
+  max-width: 1600px;
+  width: 98%;
 }
 
-.navbar .nav-item {
+// Navigation alignment
+#navbar .navbar-nav {
+  align-items: flex-start;
+  justify-content: flex-end;
+  gap: 5px;
+}
+
+#navbar .nav-item {
   text-align: center;
 }
 
-.navbar .nav-link {
+// Icon above text
+#navbar .nav-stacked {
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: flex-start;
   text-align: center;
-  padding: 8px 10px;
-  line-height: 1.3;
+  padding: 6px 8px;
+  gap: 5px;
 }
 
-.navbar .nav-icon {
-  display: block;
-  font-size: 20px;
-  line-height: 26px;
-  margin-bottom: 5px;
+// Navigation icons
+#navbar .nav-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  height: 28px;
+  line-height: 28px;
+  margin: 0;
+  transition: transform 0.2s ease;
 }
 
-.navbar .nav-text {
+// Navigation text
+#navbar .nav-text {
   display: block;
   font-size: 14px;
-  line-height: 18px;
+  font-weight: 400;
+  line-height: 1.4;
+  max-width: 115px;
+  white-space: normal;
+  text-align: center;
+  color: inherit;
+}
+
+// Icon hover animation
+#navbar .nav-stacked:hover .nav-icon {
+  transform: translateY(-3px);
+}
+
+// Active page
+#navbar .nav-item.active .nav-text {
+  color: var(--global-theme-color);
+  font-weight: 600;
+}
+
+// Dropdown arrow
+#navbar .nav-stacked.dropdown-toggle::after {
+  display: none;
+}
+
+#navbar .nav-dropdown-text::after {
+  display: inline-block;
+  margin-left: 4px;
+  vertical-align: 0.2em;
+  content: "";
+  border-top: 0.3em solid;
+  border-right: 0.3em solid transparent;
+  border-left: 0.3em solid transparent;
+}
+
+// Search and dark mode buttons
+#navbar #search-toggle,
+#navbar #light-toggle {
+  border: none;
+  background: transparent;
+  color: var(--global-text-color);
+  padding: 0;
+  cursor: pointer;
+}
+
+#navbar .toggle-container {
+  margin: 0;
+  padding: 0;
+}
+
+// Website name
+#navbar .navbar-brand {
+  font-size: 18px;
   white-space: nowrap;
+}
+
+// Mobile and tablet navigation
+@media (max-width: 1199.98px) {
+  #navbar .navbar-nav {
+    align-items: stretch;
+    width: 100%;
+    gap: 2px;
+  }
+
+  #navbar .nav-stacked {
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 15px;
+  }
+
+  #navbar .nav-icon {
+    width: 30px;
+    flex-shrink: 0;
+  }
+
+  #navbar .nav-text {
+    max-width: none;
+    text-align: left;
+    font-size: 15px;
+  }
 }
