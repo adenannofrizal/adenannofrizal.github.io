@@ -31,7 +31,7 @@ ninja.data = [{
             window.location.href = "/projects/";
           },
         },{id: "nav-publications",
-          title: "📝 Publications",
+          title: "Publications",
           description: "",
           section: "Navigation",
           handler: () => {
