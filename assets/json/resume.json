@@ -118,21 +118,21 @@
       "name": "Macroecology Laboratories, Shizuoka University, Japan",
       "position": "Research & Teaching Assistant",
       "url": "https://www.shizuoka.ac.jp/english/",
-      "startDate": "2020",
-      "endDate": "2022"
+      "startDate": "2020-10",
+      "endDate": "2022-09"
     },
     {
       "name": "Webgis Indonesia, Indonesia",
       "position": "GIS & Remote Sensing Engineer",
       "url": "",
-      "startDate": "2018",
-      "endDate": "2020"
+      "startDate": "2018-10",
+      "endDate": "2020-09"
     }
   ],
   "certificates": [
     {
       "name": "Uncertainty Analysis and Protocol Standardisation Assessment on Novel and Operational Hyperspectral Data Products",
-      "date": "2024",
+      "date": "",
       "issuer": "PANGEOS COST Action — Training School",
       "url": "",
       "icon": "fa-solid fa-satellite-dish"
