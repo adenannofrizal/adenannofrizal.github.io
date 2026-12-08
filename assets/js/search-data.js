@@ -24,7 +24,7 @@ ninja.data = [{
             window.location.href = "/cv/";
           },
         },{id: "nav-️-research-amp-projects",
-          title: "🛰️ research &amp; projects",
+          title: "🛰️ Research &amp; Projects",
           description: "",
           section: "Navigation",
           handler: () => {
