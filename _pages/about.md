@@ -13,21 +13,22 @@ profile:
     <p>Charles University, Czech Republic</p>
     <p>nofrizaa@natur.cuni.cz</p>
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+selected_papers: false
+social: true
 
 announcements:
-  enabled: false # enable after updating personal news
+  enabled: false
   scrollable: true
   limit: 10
 
 latest_posts:
-  enabled: false # enable after updating personal blog posts
+  enabled: false
   scrollable: true
   limit: 5
 ---
 
 <br>
+
 <b>Adenan Yandra Nofrizal</b> is a researcher specializing in <u>Remote Sensing</u>, <u>Vegetation Spectroscopy</u>, and <u>Geoinformatics</u>. He obtained his doctoral degree from <a href="https://cuni.cz/UKEN-1.html"><b>Charles University</b></a>, Czech Republic. His research focuses on understanding vegetation dynamics, plant functional traits, biodiversity, and ecosystem responses to climate change and environmental stress through advanced Earth observation technologies.
 <br>
 <br>
@@ -44,9 +45,61 @@ His mission is to contribute to the advancement of <i>Environmental Remote Sensi
 <br>
 <br>
 <b>Research interests:</b> Hyperspectral Remote Sensing, Imaging Spectroscopy, Vegetation Dynamics, Plant Functional Traits, Radiative Transfer Modelling, Machine Learning, Deep Learning, Biodiversity Assessment, and Ecosystem Monitoring.
-
 <br>
 <br>
 
-<b>Contact:</b> <a href="mailto:nofrizaa@natur.cuni.cz">nofrizaa@natur.cuni.cz</a>.
-<br>
+<div style="clear: both;"></div>
+
+<!-- ======================================= -->
+<!-- LATEST ACTIVITIES & NEWS                 -->
+<!-- ======================================= -->
+
+<hr style="margin-top: 30px; margin-bottom: 25px;">
+
+<h2>
+  <a href="{{ '/activities/' | relative_url }}"
+     style="color: inherit;">
+    Latest Activities &amp; News
+  </a>
+</h2>
+
+<div style="margin-top: 15px;">
+
+{% include activities.liquid limit=10 %}
+
+</div>
+
+<p style="text-align: right; margin-top: 15px;">
+  <a href="{{ '/activities/' | relative_url }}">
+    <b>View all Activities &amp; News</b>
+    <i class="fa-solid fa-arrow-right"></i>
+  </a>
+</p>
+
+<!-- ======================================= -->
+<!-- LATEST PUBLICATIONS                     -->
+<!-- ======================================= -->
+
+<hr style="margin-top: 30px; margin-bottom: 25px;">
+
+<h2>
+  <a href="{{ '/publications/' | relative_url }}"
+     style="color: inherit;">
+    Latest Publications
+  </a>
+</h2>
+
+<div class="publications" style="margin-top: 15px;">
+
+{% bibliography --group_by none --max 5 %}
+
+</div>
+
+<p style="text-align: right; margin-top: 15px;">
+  <a href="{{ '/publications/' | relative_url }}">
+    <b>View all Publications</b>
+    <i class="fa-solid fa-arrow-right"></i>
+  </a>
+</p>
+
+<hr style="margin-top: 30px; margin-bottom: 25px;">
