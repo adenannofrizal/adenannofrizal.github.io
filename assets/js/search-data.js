@@ -9,8 +9,8 @@ ninja.data = [{
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "nav-activities-amp-news",
-          title: "Activities &amp; News",
+  },{id: "nav-activities-and-news",
+          title: "Activities and News",
           description: "",
           section: "Navigation",
           handler: () => {
