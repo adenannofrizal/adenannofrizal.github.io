@@ -12,36 +12,99 @@
 
           <tr>
 
+            <!-- Activity Date -->
+
             <th scope="row"
                 style="width: 155px;
                        min-width: 125px;
                        vertical-align: top;
                        font-size: 0.85rem;
-                       padding-top: 12px;">
+                       padding-top: 12px;
+                       padding-bottom: 12px;">
 
-              <span style="color: var(--global-theme-color);">
+              <span style="color: var(--global-theme-color);
+                           font-weight: bold;">
                 {{ activity.display_date }}
               </span>
 
             </th>
 
+            <!-- Activity Description -->
+
             <td style="padding-top: 12px;
                        padding-bottom: 12px;
+                       vertical-align: top;
                        line-height: 1.6;">
 
-              <i class="{{ activity.icon }}"
-                 style="color: var(--global-theme-color);
-                        margin-right: 5px;">
-              </i>
+              <div style="display: flex;
+                          align-items: flex-start;
+                          gap: 8px;">
 
-              {{ activity.description }}
+                <!-- Activity Icon -->
 
-              {% if activity.type == "Publication" %}
-                <a href="{{ '/publications/' | relative_url }}"
-                   style="white-space: nowrap;">
-                  [Publications]
-                </a>
-              {% endif %}
+                <span style="display: inline-block;
+                             flex: 0 0 22px;
+                             width: 22px;
+                             text-align: center;
+                             color: var(--global-theme-color);">
+
+                  {% case activity.type %}
+
+                    {% when "Conference" %}
+                      <i class="fa-solid fa-microphone"></i>
+
+                    {% when "Oral Presentation" %}
+                      <i class="fa-solid fa-microphone"></i>
+
+                    {% when "Poster Presentation" %}
+                      <i class="fa-solid fa-image"></i>
+
+                    {% when "Publication" %}
+                      <i class="fa-solid fa-book-open"></i>
+
+                    {% when "Academic Achievement" %}
+                      <i class="fa-solid fa-graduation-cap"></i>
+
+                    {% when "Research Visit" %}
+                      <i class="fa-solid fa-building"></i>
+
+                    {% when "Training School" %}
+                      <i class="fa-solid fa-satellite"></i>
+
+                    {% when "Award" %}
+                      <i class="fa-solid fa-trophy"></i>
+
+                    {% when "Workshop" %}
+                      <i class="fa-solid fa-users"></i>
+
+                    {% when "Fieldwork" %}
+                      <i class="fa-solid fa-leaf"></i>
+
+                    {% else %}
+                      <i class="fa-solid fa-calendar"></i>
+
+                  {% endcase %}
+
+                </span>
+
+                <!-- Activity Text -->
+
+                <div style="flex: 1; min-width: 0;">
+
+                  {{ activity.description }}
+
+                  {% if activity.type == "Publication" %}
+
+                    <a href="{{ '/publications/' | relative_url }}"
+                       style="white-space: nowrap;">
+                      [Publications]
+                    </a>
+
+                  {% endif %}
+
+                </div>
+
+              </div>
 
             </td>
 
