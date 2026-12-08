@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "📋 cv"
+title: "📋 curriculum vitae"
 permalink: /cv/
 nav: true
 nav_order: 3
