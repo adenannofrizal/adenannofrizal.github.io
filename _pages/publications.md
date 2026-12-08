@@ -1,6 +1,7 @@
 ---
 layout: page
-title: "📝 Publications"
+title: "Publications"
+nav_icon: "📝"
 permalink: /publications/
 nav: true
 nav_order: 4
