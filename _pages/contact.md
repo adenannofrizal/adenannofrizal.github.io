@@ -1,6 +1,7 @@
 ---
 layout: page
-title: "✉️ Contact"
+title: "Contact"
+nav_icon: "✉️"
 permalink: /contact/
 nav: true
 nav_order: 7
