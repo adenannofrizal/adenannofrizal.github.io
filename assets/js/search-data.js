@@ -23,8 +23,8 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "nav-️-research-amp-projects",
-          title: "🛰️ Research &amp; Projects",
+        },{id: "nav-research-amp-projects",
+          title: "Research &amp; Projects",
           description: "",
           section: "Navigation",
           handler: () => {
@@ -38,7 +38,7 @@ ninja.data = [{
             window.location.href = "/publications/";
           },
         },{id: "nav-services-amp-communities",
-          title: "🤝 Services &amp; Communities",
+          title: "Services &amp; Communities",
           description: "",
           section: "Navigation",
           handler: () => {
