@@ -16,6 +16,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/research/";
           },
+        },{id: "nav-activities-and-news",
+          title: "🌍 activities and news",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/activities/";
+          },
         },{id: "nav-publications",
           title: "publications",
           description: "",
@@ -57,13 +64,6 @@ ninja.data = [{
           section: "Navigation",
           handler: () => {
             window.location.href = "/blog/";
-          },
-        },{id: "nav-activities",
-          title: "activities",
-          description: "",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/activities/";
           },
         },{id: "nav-contact",
           title: "contact",
