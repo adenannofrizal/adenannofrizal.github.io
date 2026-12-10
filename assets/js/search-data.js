@@ -164,7 +164,12 @@ ninja.data = [{
           section: "News",},{id: "news-we-share-our-simulation-about-heat-mitigation-of-urban-green-space-in-a-book-chapter-in-remote-sensing-for-vegetation-monitoring",
           title: 'We share our simulation about heat mitigation of urban green space in a...',
           description: "",
-          section: "News",},{id: "projects-ecological-environments",
+          section: "News",},{id: "projects-social-ecological-systems",
+          title: 'Social-Ecological Systems',
+          description: "Ecosystem Services, Social Perception, Livelihood",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/13_Research_topic_ESS/";
+            },},{id: "projects-ecological-environments",
           title: 'Ecological Environments',
           description: "Biodiversity, Ecological Environment, Conservation, Ecological Assessments",
           section: "Projects",handler: () => {
