@@ -164,12 +164,7 @@ ninja.data = [{
           section: "News",},{id: "news-we-share-our-simulation-about-heat-mitigation-of-urban-green-space-in-a-book-chapter-in-remote-sensing-for-vegetation-monitoring",
           title: 'We share our simulation about heat mitigation of urban green space in a...',
           description: "",
-          section: "News",},{id: "projects-urban-environments",
-          title: 'Urban Environments',
-          description: "Urbanization, Urban Expansion Modeling, Urban Heat Islands",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/11_Research_topic_Built/";
-            },},{id: "projects-geoinformatic-applications",
+          section: "News",},{id: "projects-geoinformatic-applications",
           title: 'Geoinformatic Applications',
           description: "Spectral Index, Remote Sensing and GIS Applications in Environment and Natural Resources",
           section: "Projects",handler: () => {
