@@ -41,6 +41,6 @@ and ecosystem processes.
 
 ## Research Illustration
 
-{% include figure.liquid path="assets/img/research/hyperspectral_lidar.png" class="img-fluid rounded z-depth-1" %}
+<img src="{{ '/assets/img/research/hyperspectral_lidar.png' | relative_url }}" class="img-fluid rounded" alt="Hyperspectral and LiDAR Remote Sensing">
 
 </div>
