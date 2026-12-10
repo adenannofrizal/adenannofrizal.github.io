@@ -45,11 +45,11 @@
       "icon": "fa-solid fa-satellite"
     },
     {
-      "name": "Vegetation Dynamics & Plant Functional Traits",
+      "name": "Plant Functional Traits, Biomass & Carbon Cycle",
       "icon": "fa-solid fa-leaf"
     },
     {
-      "name": "Radiative Transfer Modelling",
+      "name": "Radiative Transfer Modelling (RTM)",
       "icon": "fa-solid fa-sun"
     },
     {
@@ -61,11 +61,11 @@
       "icon": "fa-solid fa-earth-asia"
     },
     {
-      "name": "Forest Ecosystems & Biodiversity Monitoring",
+      "name": "Biodiversity Monitoring",
       "icon": "fa-solid fa-tree"
     },
     {
-      "name": "Precision Agriculture",
+      "name": "Forest Ecosystems & Precision Agriculture",
       "icon": "fa-solid fa-seedling"
     }
   ],
@@ -75,7 +75,7 @@
       "institution": "Charles University",
       "location": "Prague, Czech Republic",
       "url": "https://cuni.cz/UKEN-1.html",
-      "area": "Applied Geoinformatics and Cartography",
+      "area": "Geoinformatics, Cartography and Remote Sensing",
       "studyType": "Doctor of Philosophy (Ph.D)",
       "startDate": "2022-10",
       "endDate": "2026-09"
