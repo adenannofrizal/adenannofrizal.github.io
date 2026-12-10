@@ -164,17 +164,7 @@ ninja.data = [{
           section: "News",},{id: "news-we-share-our-simulation-about-heat-mitigation-of-urban-green-space-in-a-book-chapter-in-remote-sensing-for-vegetation-monitoring",
           title: 'We share our simulation about heat mitigation of urban green space in a...',
           description: "",
-          section: "News",},{id: "projects-social-ecological-systems",
-          title: 'Social-Ecological Systems',
-          description: "Ecosystem Services, Social Perception, Livelihood",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/13_Research_topic_ESS/";
-            },},{id: "projects-ecological-environments",
-          title: 'Ecological Environments',
-          description: "Biodiversity, Ecological Environment, Conservation, Ecological Assessments",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/14_Research_topic_Eco/";
-            },},{id: "projects-gacr-expro-23-07984x",
+          section: "News",},{id: "projects-gacr-expro-23-07984x",
           title: 'GACR EXPRO-23-07984X',
           description: "Pathways towards Environmental Sustainability (2023–2027)",
           section: "Projects",handler: () => {
