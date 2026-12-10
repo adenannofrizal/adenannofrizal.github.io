@@ -229,11 +229,6 @@ ninja.data = [{
           description: "Unveiling built-up patches and thermal environment in Vietnamese suburban landscapes",
           section: "Projects",handler: () => {
               window.location.href = "/projects/38_Project_HOTSAT/";
-            },},{id: "projects-biodiversity-and-ecology",
-          title: 'Biodiversity and Ecology',
-          description: "Functional diversity, forest health, ecological disturbances and ecosystem responses to environmental change.",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/biodiversity_ecology/";
             },},{id: "projects-hyperspectral-and-lidar-remote-sensing",
           title: 'Hyperspectral and LiDAR Remote Sensing',
           description: "Imaging spectroscopy, laser scanning, 3D vegetation structure and multiscale Earth observation.",
@@ -249,11 +244,6 @@ ninja.data = [{
           description: "Leaf and canopy optical properties, physical modelling and three-dimensional radiative transfer.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/radiative_transfer/";
-            },},{id: "projects-vegetation-traits-biomass-and-carbon-cycle",
-          title: 'Vegetation Traits, Biomass and Carbon Cycle',
-          description: "Plant functional traits, vegetation dynamics, biomass estimation and ecosystem carbon cycling.",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/vegetation_traits_carbon/";
             },},{
         id: 'social-email',
         title: 'email',
