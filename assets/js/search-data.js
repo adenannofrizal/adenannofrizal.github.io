@@ -234,6 +234,11 @@ ninja.data = [{
           description: "Imaging spectroscopy, laser scanning, 3D vegetation structure and multiscale Earth observation.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/hyperspectral_lidar/";
+            },},{id: "projects-radiative-transfer-modelling",
+          title: 'Radiative Transfer Modelling',
+          description: "Leaf and canopy optical properties, physical modelling and three-dimensional radiative transfer.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/radiative_transfer/";
             },},{
         id: 'social-email',
         title: 'email',
