@@ -1,4 +1,3 @@
-
 ---
 layout: page
 title: Vegetation Traits, Biomass and Carbon Cycle
