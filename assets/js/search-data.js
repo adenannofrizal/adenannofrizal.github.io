@@ -229,6 +229,11 @@ ninja.data = [{
           description: "Unveiling built-up patches and thermal environment in Vietnamese suburban landscapes",
           section: "Projects",handler: () => {
               window.location.href = "/projects/38_Project_HOTSAT/";
+            },},{id: "projects-hyperspectral-and-lidar-remote-sensing",
+          title: 'Hyperspectral and LiDAR Remote Sensing',
+          description: "Imaging spectroscopy, laser scanning, 3D vegetation structure and multiscale Earth observation.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/hyperspectral_lidar/";
             },},{
         id: 'social-email',
         title: 'email',
