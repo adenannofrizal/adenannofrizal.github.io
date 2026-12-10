@@ -234,6 +234,11 @@ ninja.data = [{
           description: "Imaging spectroscopy, laser scanning, 3D vegetation structure and multiscale Earth observation.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/hyperspectral_lidar/";
+            },},{id: "projects-machine-learning-and-deep-learning",
+          title: 'Machine Learning and Deep Learning',
+          description: "Artificial intelligence, predictive modelling, spectral analysis and hybrid retrieval approaches.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/machine_learning/";
             },},{id: "projects-radiative-transfer-modelling",
           title: 'Radiative Transfer Modelling',
           description: "Leaf and canopy optical properties, physical modelling and three-dimensional radiative transfer.",
