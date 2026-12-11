@@ -9,7 +9,7 @@ nav_order: 6
 ---
 
 <div style="text-align: center; margin-top: 25px; margin-bottom: 35px;">
-  <img src="{{ '/assets/img/services/reviewer_certificates.png' | relative_url }}"
+  <img src="{{ '/assets/img/review/reviewer_certificates.png' | relative_url }}"
        alt="Academic peer-review certificates"
        style="width: 100%; max-width: 850px; height: auto;">
 </div>
