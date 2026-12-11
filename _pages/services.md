@@ -42,7 +42,7 @@ Indonesian Surveyor Association (ISI)<br>
 
 <a href="https://www.cost.eu/actions/CA22136/">PANGEOS</a> — COST Action<br>
 <a href="https://www.cost.eu/actions/CA20118/">3DForEcoTech</a> — COST Action<br>
-ARiF — COST Action<br>
+<a href="https://arif-cost.eu/">ARiF — COST Action<br>
 
 <br>
 
@@ -118,7 +118,7 @@ ARiF — COST Action<br>
         <a href="https://www.frontiersin.org/journals/plant-science">Frontiers in Plant Science</a>.
     </div>
     <div class="col-sm-4 mt-3 mt-md-0" style="display: flex; align-items: center; justify-content: center;">
-        <img src="{{ '/assets/img/review/Frontiers.png' | relative_url }}"
+        <img src="{{ '/assets/img/review/frontiers.png' | relative_url }}"
              alt="Frontiers"
              style="width: 75%; max-height: 110px; object-fit: contain;">
     </div>
