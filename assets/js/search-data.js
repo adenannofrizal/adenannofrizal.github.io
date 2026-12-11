@@ -235,13 +235,6 @@ ninja.data = [{
           section: "Projects",handler: () => {
               window.location.href = "/projects/vegetation_traits_carbon/";
             },},{
-        id: 'social-email',
-        title: 'email',
-        section: 'Socials',
-        handler: () => {
-          window.open("mailto:%6E%6F%66%72%69%7A%61%61@%6E%61%74%75%72.%63%75%6E%69.%63%7A", "_blank");
-        },
-      },{
         id: 'social-scholar',
         title: 'Google Scholar',
         section: 'Socials',
