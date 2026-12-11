@@ -1,180 +1,182 @@
 ---
 layout: page
-permalink: /services/
-title: "Services & Communities"
+title: Services & Communities
 nav_icon: "🤝"
+permalink: /services/
 description:
 nav: true
 nav_order: 6
 ---
 
-<br>
-
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/review/review_banner.png" title="" height="80%" %}
-    </div>
+<div style="text-align: center; margin-top: 25px; margin-bottom: 35px;">
+  <img src="{{ '/assets/img/services/reviewer_certificates.png' | relative_url }}"
+       alt="Academic peer-review certificates"
+       style="width: 100%; max-width: 850px; height: auto;">
 </div>
 
-<br>
+<blockquote>
+I actively contribute to the scientific community through
+<b>academic peer-review activities</b>,
+<b>professional memberships</b>, and
+<b>international research collaborations</b>.
 
-> <p style="font-size: 18px; text-align: justify"> Over the past few years, starting from my doctoral program (2021), I have gained several opportunities to contribute to the peer-review process of over <b>30 Journals</b> from more than <b>05 Publishers</b>. </p>
-> <p style="font-size: 18px; text-algin: justify"> My goal is to ensure scientific rigor while still encouraging and helping young scientists improve their research. </p>
-
-<hr>
-<br>
-
-### **Editorial Board Member**
-
-<a href="https://link.springer.com/journal/44327/editorial-board">Discover Cities</a>, Springer<br>
-<a href="https://link.springer.com/journal/43621/editorial-board">Discover Sustainability</a>, Springer<br>
-<br>
-
-### **Guest Editor**
-
-<a href="https://www.mdpi.com/journal/sustainability/special_issues/5F78LD3752">Designing Resilient Cities: Landscape-Based Architecture and Green Space Strategies for Urban Sustainability</a> (Sustainability, MDPI)<br>
-<br>
-
-### **Project Evaluation**
-
-<a href="https://www.ncn.gov.pl/en/finansowanie-nauki/konkursy/typy/2">PRELUDIUM</a>, National Science Center, Poland
-<br>
-<br>
-
-### **Membership**
-
-International Association for Urban Climate<a href="https://urban-climate.org/"> (IAUC)</a><br>
-European Geosciences Union<a href="https://www.egu.eu//"> (EGU)</a><br>
-Global Land Programme <a href="https://glp.earth/users/trong-can-nguyen"> (GLP) </a><br>
-Young Ecosystem Service Specialists <a href="https://www.es-partnership.org/services/networking/young-es-specialists-yess/"> (YESS)</a>
-
-<br>
-<br>
+My goal is to promote scientific rigor, interdisciplinary
+collaboration, and knowledge exchange in remote sensing,
+vegetation science, geoinformatics, and environmental sciences.
+</blockquote>
 
 <hr>
 
-### **Peer Reviewer for**
+<h2 style="margin-top: 35px;">
+  <i class="fa-solid fa-book-open"></i>
+  Academic Services
+</h2>
 
-<div class="row">
-    <div class="col-sm-8 mt-3 mt-md-0">
-    <h4>Elsevier (16 Journals)</h4>
-        (1) <a href="https://www.sciencedirect.com/journal/sustainable-cities-and-society">Sustainable Cities and Society</a>; 
-        (2) <a href="https://www.journals.elsevier.com/international-journal-of-applied-earth-observation-and-geoinformation">Journal of Applied Earth Observation and Geoinformation</a>; 
-        (3) <a href="https://www.sciencedirect.com/journal/the-egyptian-journal-of-remote-sensing-and-space-sciences">The Egyptian Journal of Remote Sensing and Space Sciences</a>; 
-        (4) <a href="https://www.journals.elsevier.com/environmental-challenges">Environmental Challenges</a>; 
-        (5) <a href="https://www.cell.com/heliyon/home">Heliyon</a>; 
-        (6) <a href="https://www.sciencedirect.com/journal/world-development-sustainability">World Development Sustainability</a>; 
-        (7) <a href="https://www.sciencedirect.com/journal/journal-of-urban-management">Journal of Urban Management</a>; 
-        (8) <a href="https://www.sciencedirect.com/journal/advances-in-space-research">Advances in Space Research</a>; 
-        (9) <a href="https://www.sciencedirect.com/journal/urban-climate">Urban Climate</a>; 
-        (10) <a href="https://www.sciencedirect.com/journal/urban-forestry-and-urban-greening">Urban Forestry & Urban Greening</a>; 
-        (11) <a href="https://www.sciencedirect.com/journal/environmental-and-sustainability-indicators">Environmental and Sustainability Indicators</a>; 
-        (12) <a href="https://www.sciencedirect.com/journal/applied-geography">Applied Geography</a>; 
-        (13) <a href="https://www.sciencedirect.com/journal/energy">Energy</a>; 
-        (14) <a href="https://www.sciencedirect.com/journal/remote-sensing-applications-society-and-environment">Remote Sensing Applications: Society and Environment</a>; 
-        (15) <a href="https://www.sciencedirect.com/journal/journal-of-environmental-management">Journal of Environmental Management</a>; 
-        (16) <a href="https://www.sciencedirect.com/journal/ecohydrology-and-hydrobiology">Ecohydrology & Hydrobiology</a>; 
-    </div>
-    <div class="col-sm-4 mt-3 mt-md-0">    
-        {% include figure.liquid path="assets/img/review/Elsevier.png" height="20%" %}
-    </div>
-</div>
+<h4 style="margin-top: 25px;">Journal Peer Reviewer</h4>
 
-<br>
+I contribute to the peer-review process of international
+scientific journals covering remote sensing, plant science,
+ecology, environmental monitoring, and artificial intelligence.
 
-<div class="row">
-    <div class="col-sm-8 mt-3 mt-md-0">
-        <h4>Springer & Springer Nature (7 Journals)</h4>
-        (1) <a href="https://www.springer.com/journal/11356">Environmental Science and Pollution Research</a>; 
-        (2) <a href="https://link.springer.com/journal/704">Theoretical and Applied Climatology</a>; 
-        (3) <a href="https://www.nature.com/srep/">Scientific Reports</a>; 
-        (4) <a href="https://link.springer.com/journal/41748">Earth Systems and Environment</a>; 
-        (5) <a href="https://link.springer.com/journal/10661">Environmental Monitoring and Assessment</a>; 
-        (6) <a href="https://link.springer.com/journal/11119">Precision Agriculture</a> 
-        (7) <a href="https://link.springer.com/journal/44327">Discover Cities</a>      
-    </div>
-    <div class="col-sm-4 mt-3 mt-md-0">    
-        {% include figure.liquid path="assets/img/review/Springer.png" height="25%" %}
-    </div>
-</div>
+<ul style="line-height: 1.9;">
 
-<br>
+  <li>IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing</li>
 
-<div class="row">
-    <div class="col-sm-8 mt-3 mt-md-0">
-       <h4>Taylor and Francis (7 Journals)</h4>
-        (1) <a href="https://www.tandfonline.com/journals/tjde20">International Journal of Digital Earth</a>; 
-        (2) <a href="https://www.tandfonline.com/journals/tgsi20">Geo-spatial Information Science</a>;
-        (3) <a href="https://www.tandfonline.com/journals/oaes21">Sustainable Environment</a>;
-        (4) <a href="https://www.tandfonline.com/journals/nurw20">Urban Water Journal</a>;
-        (5) <a href="https://www.tandfonline.com/journals/tgei20">Geocarto International</a>;
-        (6) <a href="https://www.tandfonline.com/journals/tabe20">Journal of Asian Architecture and Building Engineering</a>;
-        (7) <a href="https://www.tandfonline.com/journals/rapt20">Asia Pacific Journal of Tourism Research</a>;
-    </div>
-    <div class="col-sm-4 mt-3 mt-md-0">    
-        {% include figure.liquid path="assets/img/review/taylor_francis.jpg" height="30%" %}
-    </div>
-</div>
+  <li>Geo-spatial Information Science</li>
 
-<br>
+  <li>Ecological Informatics</li>
 
-<div class="row">
-    <div class="col-sm-8 mt-3 mt-md-0">
-       <h4>MDPI (6 Journals)</h4>
-        (1) <a href="https://www.mdpi.com/journal/remotesensing">Remote Sensing</a>; 
-        (2) <a href="https://www.mdpi.com/journal/sustainability">Sustainability</a>; 
-        (3) <a href="https://www.mdpi.com/journal/atmosphere">Atmosphere</a>; 
-        (4) <a href="https://www.mdpi.com/journal/agriculture">Agriculture</a>; 
-        (5) <a href="https://www.mdpi.com/journal/sensors">Sensors</a>;
-        (6) <a href="https://www.mdpi.com/journal/land">Land</a>
-    </div>
-    <div class="col-sm-4 mt-3 mt-md-0">    
-        {% include figure.liquid path="assets/img/review/mdpi.jpg" height="1%" %}
-    </div>
-</div>
+  <li>BioResources</li>
 
-<br>
+  <li>Frontiers in Plant Science</li>
 
-<div class="row">
-    <div class="col-sm-8 mt-3 mt-md-0">
-       <h4>IOP (4 Journals)</h4>
-        (1) <a href="https://iopscience.iop.org/journal/1748-9326">Environmental Research Letters</a>; 
-        (2) <a href="https://iopscience.iop.org/journal/2515-7620">Environmental Research Communications</a>; 
-        (3) <a href="https://iopscience.iop.org/journal/2752-664X">Environmental Research: Ecology</a>;  
-        (4) <a href="https://iopscience.iop.org/journal/2752-5309">Environmental Research: Health</a> 
-    </div>
-    <div class="col-sm-4 mt-3 mt-md-0">    
-        {% include figure.liquid path="assets/img/review/IOP_logo.jpg" height="1%" %}
-    </div>
-</div>
+  <li>Environmental Monitoring and Assessment</li>
 
-<br>
+  <li>New Forests</li>
 
-<div class="row">
-    <div class="col-sm-8 mt-3 mt-md-0">
-       <h4>Wiley (1 Journal)</h4>
-        (1) <a href="https://onlinelibrary.wiley.com/journal/1099145X">Land Degradation & Development</a>
-    </div>
-    <div class="col-sm-4 mt-3 mt-md-0">    
-        {% include figure.liquid path="assets/img/review/wiley_logo.png" height="10%" %}
-    </div>
-</div>
+  <li>Plant Methods</li>
 
-<br>
+  <li>Industrial Crops and Products</li>
 
-<div class="row">
-    <div class="col-sm-8 mt-3 mt-md-0">
-       <h4>Other Journals & Conferences</h4>
-        (1) <a href="http://www.serena.unina.it/index.php/tema/">TEMA Journal of Land Use, Mobility and Environment</a> (ESCI); 
-        (2) <a href="https://www.eurogeojournal.eu/index.php/egj/index">European Journal of Geography</a> (Scopus)
-        (3) <a href="https://ctujs.ctu.edu.vn/index.php/ctujs/index">CTU Journal of Innovation and Sustainable Development</a> (ACI, DOAJ); 
-        (4) The 42nd Asian Conference on Remote Sensing <a href="https://a-a-r-s.org/">(AARS)</a>; 
-        (5) National GIS Conference in Vietnam (<a href="https://gis2024.ctu.edu.vn/">GIS2024</a>)
-    </div>
-    <div class="col-sm-4 mt-3 mt-md-0">    
-    </div>
-</div>
+  <li>Plant Physiology and Biochemistry</li>
 
-<br>
+  <li>Artificial Intelligence in Agriculture</li>
 
-<hr>
+</ul>
+
+<hr style="margin-top: 40px; margin-bottom: 30px;">
+
+<h2>
+  <i class="fa-solid fa-users"></i>
+  Professional Memberships
+</h2>
+
+<p>
+I participate in scientific and professional communities
+that support the advancement of remote sensing,
+photogrammetry, geospatial science, and environmental research.
+</p>
+
+<ul style="line-height: 1.9;">
+
+  <li>
+    <a href="https://spie.org/" target="_blank" rel="noopener noreferrer">
+      SPIE
+    </a>
+    — Remote Sensing
+  </li>
+
+  <li>
+    <a href="https://www.isprs.org/" target="_blank" rel="noopener noreferrer">
+      International Society for Photogrammetry and Remote Sensing (ISPRS)
+    </a>
+    — Student Consortium
+  </li>
+
+  <li>
+    Indonesian Surveyor Association (ISI)
+  </li>
+
+</ul>
+
+<hr style="margin-top: 40px; margin-bottom: 30px;">
+
+<h2>
+  <i class="fa-solid fa-globe"></i>
+  International Research Communities
+</h2>
+
+<p>
+I engage with international scientific networks to
+strengthen research collaboration, exchange knowledge,
+and advance interdisciplinary approaches in vegetation
+remote sensing and ecosystem monitoring.
+</p>
+
+<h4 style="margin-top: 25px;">
+  PANGEOS
+</h4>
+
+<p>
+European research network focusing on vegetation
+monitoring and the integration of optical Earth
+observation technologies.
+</p>
+
+<p>
+  <a href="https://www.cost.eu/actions/CA22136/"
+     target="_blank" rel="noopener noreferrer">
+    COST Action CA22136
+  </a>
+</p>
+
+<h4 style="margin-top: 25px;">
+  3DForEcoTech
+</h4>
+
+<p>
+International research community focusing on
+three-dimensional forest observations, laser scanning,
+forest structure, and ecosystem monitoring.
+</p>
+
+<h4 style="margin-top: 25px;">
+  ARiF
+</h4>
+
+<p>
+International COST Action research community.
+</p>
+
+<hr style="margin-top: 40px; margin-bottom: 30px;">
+
+<h2>
+  <i class="fa-solid fa-handshake"></i>
+  Scientific Collaboration
+</h2>
+
+<p>
+I welcome opportunities for scientific collaboration,
+knowledge exchange, interdisciplinary research, and
+academic networking in the following areas:
+</p>
+
+<ul style="line-height: 1.9;">
+
+  <li>Hyperspectral and LiDAR Remote Sensing</li>
+
+  <li>Vegetation Traits, Biomass and Carbon Cycle</li>
+
+  <li>Radiative Transfer Modelling</li>
+
+  <li>Machine Learning and Deep Learning</li>
+
+  <li>Biodiversity and Ecology</li>
+
+</ul>
+
+<p>
+For potential research collaborations and academic
+activities, please feel free to
+<a href="mailto:nofrizaa@natur.cuni.cz">contact me</a>.
+</p>
