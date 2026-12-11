@@ -42,7 +42,7 @@ Indonesian Surveyor Association (ISI)<br>
 
 <a href="https://www.cost.eu/actions/CA22136/">PANGEOS</a> — COST Action<br>
 <a href="https://www.cost.eu/actions/CA20118/">3DForEcoTech</a> — COST Action<br>
-<a href="https://arif-cost.eu/">ARiF — COST Action<br>
+<a href="https://arif-cost.eu/">ARiF</a> — COST Action<br>
 
 <br>
 
