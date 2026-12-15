@@ -1,3 +1,13 @@
+- date: "2026-11-20"
+  display_date: "20 November 2026"
+  type: "Award"
+  icon: "fa-solid fa-trophy"
+  description: >
+    I am delighted to announce that my doctoral dissertation
+    at <b>Charles University</b>, Czech Republic, has received
+    the distinction of <b><i>Cum Laude</i></b>.
+    <a href="/gallery/#cum-laude">[View Document]</a>
+
 - date: "2026-10-09"
   display_date: "09 October 2026"
   type: Academic Achievement
