@@ -22,8 +22,8 @@ nav_order: 8
 
     </a>
 
-    <p style="font-size: 16px; font-style: italic; margin-top: 15px;">
-        My doctoral dissertation received the distinction of Cum Laude at Charles University, Czech Republic, in 2026.
+    <p style="font-size: 12px; font-style: italic; margin-top: 15px;">
+       Awarded the Cum Laude distinction for my doctoral dissertation at Charles University, Czech Republic, in 2026.
     </p>
 
 </div>
