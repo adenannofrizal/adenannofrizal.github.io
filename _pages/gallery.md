@@ -18,7 +18,7 @@ nav_order: 8
 
         <img src="{{ '/assets/img/gallery/cum_laude.png' | relative_url }}"
              alt="Doctoral Dissertation Cum Laude"
-             style="width: 30%; max-width: 800px; height: auto;">
+             style="width: 50%; max-width: 800px; height: auto;">
 
     </a>
 
