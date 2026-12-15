@@ -1,6 +1,7 @@
+
 ---
 layout: page
-title: "Gallery"
+title: Gallery
 nav_icon: "📷"
 permalink: /gallery/
 description: A visual journey through my research and academic experiences.
@@ -8,18 +9,26 @@ nav: true
 nav_order: 8
 ---
 
-## Fieldwork and research
+<br>
 
-Photographs from field campaigns, vegetation spectroscopy, remote sensing experiments, and laboratory activities.
+<div id="cum-laude" style="text-align: center; scroll-margin-top: 140px;">
 
-## Conferences and workshops
+    <a href="{{ '/assets/img/gallery/cum_laude.png' | relative_url }}"
+       target="_blank"
+       rel="noopener noreferrer">
 
-Academic conferences, scientific presentations, workshops, and international collaborations.
+        <img src="{{ '/assets/img/gallery/cum_laude.png' | relative_url }}"
+             alt="Doctoral Dissertation Cum Laude"
+             style="width: 80%; max-width: 800px; height: auto;">
 
-## International research visits
+    </a>
 
-Research experiences in the Czech Republic, Germany, Japan, and Indonesia.
+    <p style="font-size: 16px; font-style: italic; margin-top: 15px;">
+        My doctoral dissertation received the distinction of Cum Laude at Charles University, Czech Republic, in 2026.
+    </p>
 
-## Academic life
+</div>
 
-Memorable moments throughout my academic and professional journey.
+<br>
+<hr>
+<br>
